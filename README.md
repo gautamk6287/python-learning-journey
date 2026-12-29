@@ -10,14 +10,14 @@ and experiment with different concepts.
 
 | No. | Notebook | Status |
 |-----|----------|--------|
-| 01 | [Python Basics](./01-python-basics.ipynb) | Completed |
+| 01 | [Python Basics](./01_python_practice.ipynb) | Completed |
 | 02 | Operators | Upcoming |
 | 03 | Type Casting | Upcoming |
 | 04 | Lists | Upcoming |
 
 ## Run My Notebook
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gautamk6287/python-learning-journey/blob/main/01-python-basics.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gautamk6287/python-learning-journey/blob/main/01_python_practice.ipynb)
 
 ## What I've Learned
 
